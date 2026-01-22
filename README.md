@@ -24,5 +24,5 @@ Para o gráfico funcionar, você precisa do **Graphviz** no sistema:
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/SEU_USUARIO/Warlord-Codex.git](https://github.com/SEU_USUARIO/Warlord-Codex.git)
+   git clone https://github.com/rootk0ruj40x/THE-WARLORD-S-CODEX
    cd Warlord-Codex
